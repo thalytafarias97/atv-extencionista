@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Página Educativa — Angatuba-SP</title>
+  <meta name="description" content="Conteúdos interativos para crianças de comunidades rurais de Angatuba-SP. Vídeos, imagens e quizzes para promover inclusão digital." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <h1 class="site-title">Aprender em Angatuba</h1>
+      <nav class="main-nav" role="navigation" aria-label="Menu principal">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰</button>
+        <ul id="navList" class="nav-list">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#conteudos">Conteúdos</a></li>
+          <!-- removido <li><a href="#quiz">Quiz</a></li> -->
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / introdução -->
+    <section id="home" class="hero" aria-labelledby="heroTitle">
+      <h2 id="heroTitle">Bem-vindos! Aprender pode ser divertido.</h2>
+      <p class="lead">Materiais simples e interativos para crianças das comunidades rurais de Angatuba-SP — pensado para uso em celular e computador.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#conteudos">Ver conteúdos</a>
+        <!-- removido o botão de quiz -->
+        <a class="btn" href="pagina1.html">História Local</a>
+        <a class="btn btn-secondary" href="pagina2.html">Meio Ambiente</a>
+      </div>
+    </section>
+
+    <!-- Conteúdos -->
+    <section id="conteudos" class="section" aria-labelledby="conteudosTitle">
+      <h3 id="conteudosTitle">Conteúdos Interativos</h3>
+
+      <article class="card">
+        <h4>Aprendizados</h4>
+        <p>Aprender sobre a nossa história é divertido! Descubra como nossa comunidade mudou ao longo do tempo, conheça tradições antigas e curiosidades que vão despertar sua imaginação.</p>
+        <!-- imagem removida -->
+      </article>
+
+      <article class="card">
+        <h4>Ciência Fácil (vídeo explicativo)</h4>
+        <p>Vídeo curto com experimento simples usando materiais caseiros — ideal para professores demonstrarem em sala.</p>
+        <div class="video-wrap">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/D9HDgpvY5-Y" title="Experimento simples em vídeo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <article class="card">
+  <h4>Atividades Visuais</h4>
+  <p>Divirta-se com imagens para recortar, colorir e colar! Essas atividades ajudam a desenvolver criatividade e atenção, e você pode montar seus próprios desenhos, murais ou histórias ilustradas.</p>
+  <div class="image-grid">
+    <img src="imagens/74cc06e177caf80554f40f799cfc27d30bdea1e6.jpg" alt="Imagem divertida para colorir 1" class="responsive-img small" />
+    <img src="imagens/7d023cbcc270e6353a7a4848ea580fbb90b6ea14.jpg" alt="Imagem divertida para colorir 2" class="responsive-img small" />
+    <img src="imagens/brincadeira-inspiracao-tv.jpg" alt="Imagem divertida para colorir 3" class="responsive-img small" />
+  </div>
+  <p>Dica: peça para um adulto ajudar e transforme suas criações em um mural da turma ou da sua família!</p>
+</article>
+    </section>
+
+    <!-- seção do Quiz removida -->
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Projeto: Página Educativa — Comunidades Rurais de Angatuba-SP • ODS: Educação de qualidade</p>
+    <p class="small">Desenvolvido com HTML, CSS e JavaScript — design simples e acessível.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

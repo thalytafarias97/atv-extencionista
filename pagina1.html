@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>História Local — Aprender em Angatuba</title>
+  <meta name="description" content="História Local" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <h1 class="site-title">Aprender em Angatuba</h1>
+      <nav class="main-nav" role="navigation" aria-label="Menu principal">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰</button>
+        <ul id="navList" class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="pagina1.html">História Local</a></li>
+          <li><a href="pagina2.html">Meio Ambiente</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <h2>História Local</h2>
+      <p><strong>História Local:</strong> Conhecer a história do lugar onde vivemos nos ajuda a valorizar nossas raízes e compreender como nossa comunidade se transformou ao longo do tempo.  
+      Cada cidade, bairro ou vila tem histórias únicas sobre seus primeiros habitantes, tradições, festas e mudanças.</p>
+
+      <p>Algumas ideias de atividades sobre história:</p>
+      <ul>
+        <li>Entrevistar pessoas mais velhas da comunidade para registrar memórias.</li>
+        <li>Montar uma linha do tempo com fotos antigas e atuais.</li>
+        <li>Pesquisar no mapa pontos históricos da cidade.</li>
+        <li>Comparar como eram as casas, escolas e transportes antigamente e hoje.</li>
+      </ul>
+
+      <p>Essas atividades podem se transformar em exposições, murais ou apresentações em sala de aula, fortalecendo o sentimento de pertencimento dos alunos à sua história local.</p>
+    </section>
+
+    <!-- Bloco do Quiz -->
+    <section id="quiz" class="section" aria-labelledby="quizTitle">
+      <h3 id="quizTitle">Quiz — História Local</h3>
+      <p>Responda e veja o resultado. As perguntas são simples, para praticar leitura e compreensão.</p>
+
+      <div id="quizContainer" class="quiz">
+        <div id="questions"></div>
+        <div class="quiz-actions">
+          <button id="submitQuiz" class="btn">Enviar respostas</button>
+          <button id="resetQuiz" class="btn btn-secondary">Refazer</button>
+        </div>
+        <div id="quizResult" class="quiz-result" aria-live="polite" tabindex="-1"></div>
+      </div>
+    </section>
+    <!-- Fim do bloco do Quiz -->
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Projeto: Página Educativa — Comunidades Rurais de Angatuba-SP</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
